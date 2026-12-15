@@ -350,3 +350,11 @@ div.arquivo{grid-template-columns:56px 1fr}
 }
 footer .insta{display:inline-flex;align-items:center;gap:.5rem}
 footer .insta svg{width:22px;height:22px}
+
+/* redes sociais no rodapé */
+footer .redes{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:.4rem}
+footer .redes a{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;border:1px solid rgba(238,240,236,.18);color:var(--papel);transition:color .2s,border-color .2s}
+footer .redes a:hover{color:var(--ambar-claro);border-color:var(--ambar-claro)}
+footer .redes svg{width:20px;height:20px}
+footer .rodape-comunidade{display:inline-flex;align-items:center;gap:.5rem}
+footer .rodape-comunidade svg{width:20px;height:20px;color:#25D366}
